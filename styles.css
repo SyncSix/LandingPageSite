@@ -11,11 +11,6 @@
 .closing-logo{width:134px;height:74px;object-fit:contain;object-position:left center;margin-bottom:12px}
 
 
-a.syncsix
-{
- text-decoration: underline;
-}
-
 /* Ajustes responsivos — edição 2 */
 .brand img{width:112px;height:56px;object-fit:contain}
 .nav-mobile-cta{display:none!important}
@@ -104,3 +99,15 @@ a.syncsix
 }
 
 @media(max-width:760px){.nav-links{top:100%}}
+
+/* Demonstrações dos três perfis — Conheça o Projeto */
+.solution-cta{flex-wrap:wrap}
+.project-profile-access{width:100%;flex:0 0 100%;border-top:1px solid rgba(21,75,111,.14);padding-top:23px}
+.project-profile-access h4{margin:0 0 5px;color:var(--navy);font-size:15px;font-weight:700;letter-spacing:-.025em}
+.project-profile-access>p{margin:0 0 15px;font-size:12px;color:var(--muted)}
+.project-profile-buttons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.project-profile-button{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:15px 17px;min-height:52px;border:1px solid #c9dce7;border-radius:12px;background:#fff;color:var(--navy);font-weight:700;font-size:12px;transition:background .2s,transform .2s,border-color .2s,box-shadow .2s}
+.project-profile-button span:last-child{font-size:18px;font-weight:500}
+.project-profile-button:hover{background:#f7fafc;transform:translateY(-2px);border-color:var(--blue);box-shadow:0 8px 20px rgba(21,75,111,.08)}
+.project-profile-button:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+@media(max-width:680px){.project-profile-buttons{grid-template-columns:1fr}.project-profile-button{min-height:50px}.project-profile-access{padding-top:19px}}
